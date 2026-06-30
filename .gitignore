@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 环境配置（不要提交真实 API key）
+.env
+.env.local
+.env.*.local
+
+# 数据 & 索引
+data/*.pdf
+data/*.doc
+data/*.docx
+storage/
+*.faiss
+*.pkl
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Claude Code
+.claude/
+
+# 日志
+*.log
+logs/
+
+# 临时
+tmp/
+temp/

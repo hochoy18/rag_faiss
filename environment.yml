@@ -1,0 +1,29 @@
+name: rag-faiss
+channels:
+  - pytorch          # FAISS 优化版所在频道
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - faiss-cpu=1.8.*  # conda-forge 预编译版（带 BLAS）
+  - numpy>=1.24
+  - pydantic>=2.6
+  - pydantic-settings>=2.2
+  - python-dotenv>=1.0
+  - pip
+  - pip:
+      - pypdf>=4.0         # PDF 加载
+      - python-docx>=1.1   # docx 写入/读取
+      - docx2txt>=0.8      # Docx2txtLoader 依赖（langchain-community）
+      - ollama>=0.3        # Ollama Python SDK（embedding）
+      - openai>=1.30       # LLM（MiniMax 走 OpenAI 兼容协议）
+      - requests>=2.31     # 备用 HTTP 客户端
+      - ruff>=0.4
+      - pytest>=8
+      # ====== LangChain（模块化包）======
+      - langchain>=0.3
+      - langchain-core>=0.3
+      - langchain-community>=0.3
+      - langchain-text-splitters>=0.3
+      - langchain-ollama>=0.2          # Ollama 集成
+      - langchain-openai>=0.2         # OpenAI 兼容协议（MiniMax 走这个）
